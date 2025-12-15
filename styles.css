@@ -1,0 +1,33 @@
+body {
+  background: #22c55e;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game-box {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  width: 100px;
+}
+
+button {
+  padding: 10px;
+  margin-left: 5px;
+  background: #16a34a;
+  color: white;
+  border: none;
+}
+
+#message {
+  margin-top: 15px;
+  font-size: 18px;
+}
